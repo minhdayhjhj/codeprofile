@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KhangDev | Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"></script>
+</head>
+<body>
+    <div class="preloader">
+        <div class="spinner"></div>
+    </div>
+    <div id="particles-js"></div>
+    <div class="container">
+        <div class="left-panel">
+            <div class="header">
+                <span>KhangDev | DEVELOPER</span>
+            </div>
+            <div class="image-container" data-tilt>
+                <img src="avatar-dep-cho-nam-2.jpg" alt="KhangDev">
+            </div>
+            <div class="footer-left">
+                <span>Chính sách Quyền riêng tư</span>
+            </div>
+        </div>
+        <div class="right-panel">
+            <div class="header-right">
+                <span>TRANG CHỦ</span>
+            </div>
+            <div class="main-content">
+                <h1>Xin chào,<br>mình là <span id="typed-name"></span></h1>
+                <p id="typed-description"></p>
+                <div class="buttons">
+                    <button>DỰ ÁN</button>
+                    <button>GITHUB</button>
+                    <button>BLOG</button>
+                    <button>LIÊN HỆ</button>
+                </div>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/khang.khang.854280/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.tiktok.com/@khangprokiller" target="_blank"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-right">
+                <span>© 2025 bản quyền của KhangDev.</span>
+            </div>
+        </div>
+    </div>
+    <script>
+        new Typed('#typed-name', {
+            strings: ['KhangDev.'],
+            typeSpeed: 100,
+            backSpeed: 50,
+            loop: false,
+            showCursor: false
+        });
+
+        new Typed('#typed-description', {
+            strings: ['Một nhà phát triển đam mê với HTML, CSS, và JavaScript.^1000 Luôn sẵn sàng cho những dự án sáng tạo.'],
+            typeSpeed: 50,
+            startDelay: 2000,
+            loop: false,
+            showCursor: false
+        });
+
+        particlesJS.load('particles-js', 'particles.json', function() {
+            console.log('callback - particles.js config loaded');
+        });
+
+        window.addEventListener('load', () => {
+            const preloader = document.querySelector('.preloader');
+            preloader.classList.add('preloader-hidden');
+        });
+    </script>
+</body>
+</html>
